@@ -1,0 +1,11 @@
+/dustit
+/dist/
+*.test
+*.out
+coverage.*
+.DS_Store
+/generated/
+/dustit-report*.html
+/macos/DustIt/.build/
+/.claude/
+/macclean
